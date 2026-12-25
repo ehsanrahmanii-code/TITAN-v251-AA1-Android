@@ -1,2 +1,23 @@
-# TITAN-v251-AA1-Android
-TITAN T251 AA1 — Android APK (Chaquopy + Flask). Data locked to AA1. Port 10561. Completely new icon. Path locks unlocked at build.
+# TITAN 2.5.51 AA1 — Android APK
+
+TITAN **T251 / 2.5.51 AA1** as a **self-contained Android APK**.
+
+- Full modular Flask engine via **Chaquopy**
+- Data locked to **Internal Storage / AA1** only
+- Server port **10561** (no conflict with previous Titan APKs)
+- Completely new app icon & logo
+- Path locks neutralized at build time
+
+## Build APK
+
+1. Upload `T251.zip` to the **root** of this repository
+2. Go to **Actions** → **Build Titan 2.5.51 AA1 APK** → **Run workflow**
+3. Wait ~15–25 min
+4. Download the APK from **Artifacts** or the **Release**
+
+## Install
+
+1. Install the APK
+2. Grant **All files access** (Android 11+)
+3. Wait 30–90 seconds for the engine to boot
+4. Data & logs: `/storage/emulated/0/AA1/`
